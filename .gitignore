@@ -29,3 +29,7 @@ web_sota/node_modules/
 *.mcpb
 mcpb/src/
 dist/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
